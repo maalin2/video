@@ -1,0 +1,6 @@
+*.swp
+
+PLAN
+video/node_modules
+video/target
+video/pkg
